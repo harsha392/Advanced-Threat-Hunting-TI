@@ -1,0 +1,5 @@
+[
+  {"@timestamp":"2025-12-15T11:00:00Z","process.name":"powershell.exe","process.args":"-nop -w hidden -EncodedCommand <obfuscated>","user.name":"ServiceUser","host.name":"WIN-01","event.code":"4688","event.description":"Process creation"},
+  {"@timestamp":"2025-12-15T11:05:00Z","process.name":"powershell.exe","process.args":"-EncodedCommand <obfuscated>","user.name":"ServiceUser","host.name":"WIN-01","event.code":"4688","event.description":"Process creation"},
+  {"@timestamp":"2025-12-15T11:15:00Z","process.name":"powershell.exe","process.args":"-nop -w hidden -EncodedCommand <another>","user.name":"ServiceUser","host.name":"WIN-01","event.code":"4688","event.description":"Process creation"}
+]

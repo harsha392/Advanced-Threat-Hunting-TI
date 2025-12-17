@@ -1,0 +1,13 @@
+[
+  {"@timestamp":"2025-12-15T10:00:00Z","event.code":"4625","user.name":"John.Doe","source.ip":"192.168.1.50","host.name":"WIN-01","logon.type":3,"event.description":"Failed login attempt"},
+  {"@timestamp":"2025-12-15T10:05:00Z","event.code":"4625","user.name":"John.Doe","source.ip":"192.168.1.50","host.name":"WIN-01","logon.type":3,"event.description":"Failed login attempt"},
+  {"@timestamp":"2025-12-15T10:10:00Z","event.code":"4625","user.name":"John.Doe","source.ip":"192.168.1.50","host.name":"WIN-01","logon.type":3,"event.description":"Failed login attempt"},
+  {"@timestamp":"2025-12-15T10:15:00Z","event.code":"4625","user.name":"John.Doe","source.ip":"192.168.1.50","host.name":"WIN-01","logon.type":3,"event.description":"Failed login attempt"},
+  {"@timestamp":"2025-12-15T10:20:00Z","event.code":"4625","user.name":"John.Doe","source.ip":"192.168.1.50","host.name":"WIN-01","logon.type":3,"event.description":"Failed login attempt"},
+  {"@timestamp":"2025-12-15T10:25:00Z","event.code":"4625","user.name":"John.Doe","source.ip":"192.168.1.50","host.name":"WIN-01","logon.type":3,"event.description":"Failed login attempt"},
+  {"@timestamp":"2025-12-15T11:00:00Z","event.code":"4624","user.name":"Admin","source.ip":"203.0.113.5","destination.ip":"WIN-01","network.direction":"inbound","host.name":"WIN-01","event.description":"Successful login"},
+  {"@timestamp":"2025-12-15T12:00:00Z","event.code":"4624","user.name":"John.Doe","source.ip":"192.168.1.100","destination.ip":"WIN-02","network.direction":"inbound","host.name":"WIN-02","event.description":"Successful login"},
+  {"@timestamp":"2025-12-15T12:05:00Z","event.code":"4624","user.name":"John.Doe","source.ip":"192.168.1.100","destination.ip":"WIN-02","network.direction":"inbound","host.name":"WIN-02","event.description":"Successful login"},
+  {"@timestamp":"2025-12-15T12:10:00Z","event.code":"4624","user.name":"John.Doe","source.ip":"192.168.1.100","destination.ip":"WIN-02","network.direction":"inbound","host.name":"WIN-02","event.description":"Successful login"},
+  {"@timestamp":"2025-12-15T12:15:00Z","event.code":"4624","user.name":"John.Doe","source.ip":"192.168.1.100","destination.ip":"WIN-02","network.direction":"inbound","host.name":"WIN-02","event.description":"Successful login"}
+]

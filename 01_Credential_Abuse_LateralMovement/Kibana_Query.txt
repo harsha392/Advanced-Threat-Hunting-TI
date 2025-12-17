@@ -1,0 +1,9 @@
+# Failed login detection
+event.code:4625
+| stats count() by user.name, source.ip, interval=1h
+| where count_ > 5
+
+# Lateral movement detection
+event.code:4624 AND network.direction:inbound
+| stats count() by source.ip, destination.ip, user.name
+| where count_ > 3

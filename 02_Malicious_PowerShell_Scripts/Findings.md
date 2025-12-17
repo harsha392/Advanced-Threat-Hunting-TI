@@ -1,0 +1,3 @@
+- Suspicious PowerShell execution by 'ServiceUser'
+- Host WIN-01 affected, command "-nop -w hidden -EncodedCommand <obfuscated>"
+- Recommended further investigation

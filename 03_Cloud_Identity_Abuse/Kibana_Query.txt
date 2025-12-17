@@ -1,0 +1,3 @@
+event.category:authentication AND (cloud.provider:azure OR cloud.provider:aws)
+| stats count() by user.name, source.ip, location
+| where count_ > 2

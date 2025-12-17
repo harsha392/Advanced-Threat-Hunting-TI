@@ -1,0 +1,1 @@
+process.name:"powershell.exe" AND (process.args:"-EncodedCommand" OR process.args:"-nop -w hidden")

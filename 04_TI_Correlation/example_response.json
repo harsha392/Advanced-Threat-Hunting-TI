@@ -1,0 +1,47 @@
+{
+  "hits": {
+    "total": { "value": 8 },
+    "hits": [
+      {
+        "_source": {
+          "@timestamp": "2025-12-15T10:00:00Z",
+          "event": { "code": "4625" },
+          "user": { "name": "John.Doe" },
+          "source": { "ip": "192.168.1.50" },
+          "host": { "name": "WIN-01" },
+          "event.description": "Failed login attempt"
+        }
+      },
+      {
+        "_source": {
+          "@timestamp": "2025-12-15T10:05:00Z",
+          "event": { "code": "4625" },
+          "user": { "name": "John.Doe" },
+          "source": { "ip": "192.168.1.50" },
+          "host": { "name": "WIN-01" },
+          "event.description": "Failed login attempt"
+        }
+      },
+      {
+        "_source": {
+          "@timestamp": "2025-12-15T10:10:00Z",
+          "event": { "code": "4625" },
+          "user": { "name": "John.Doe" },
+          "source": { "ip": "192.168.1.50" },
+          "host": { "name": "WIN-01" },
+          "event.description": "Failed login attempt"
+        }
+      },
+      {
+        "_source": {
+          "@timestamp": "2025-12-15T10:15:00Z",
+          "event": { "code": "4625" },
+          "user": { "name": "John.Doe" },
+          "source": { "ip": "192.168.1.50" },
+          "host": { "name": "WIN-01" },
+          "event.description": "Failed login attempt"
+        }
+      }
+    ]
+  }
+}
